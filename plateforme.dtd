@@ -1,0 +1,58 @@
+<!-- ENTITY DTD de l'exercice 5  -->
+<!ENTITY nomDePlateforme "Plateforme ISITCOM">
+<!ENTITY adresseDeSite "https://www.isitcom.tn">
+
+<!-- Question Majeur : Choisir un ELEMENT et le rendez PARAMETER ENTITY -->
+<!ENTITY % contenuNom "(#PCDATA)" >
+
+<!-- ELEMENT DTD de l'exercice 1, 2, 3, 3  -->
+<!ELEMENT plateforme (info, enseignant+, cours+)>
+
+<!-- ELEMET DTD de l'exercice 5  -->
+<!ELEMENT info (nom, adresse)>
+
+<!ELEMENT enseignant (nom, email)>
+<!ATTLIST enseignant id ID #REQUIRED>
+
+<!ELEMENT cours (titre, description, etudiant+, ressource*)>
+<!ATTLIST cours
+  id ID #REQUIRED
+  niveau (debutant | intermediaire | avance) #REQUIRED
+  enseignant_ref IDREF #REQUIRED
+>
+<!ELEMENT titre (#PCDATA)>
+<!ELEMENT description (#PCDATA)>
+<!-- ELEMET DTD de l'enseignant et de ELEMENT info ==> car les deux ELEMENT sont le même  -->
+<!ELEMENT nom (#PCDATA)>
+<!ELEMENT email (#PCDATA)>
+<!ELEMENT adresse (#PCDATA)>
+
+<!ELEMENT etudiant (nom, prenom)>
+<!ATTLIST etudiant
+  matricule ID #REQUIRED
+  statut (actif) #FIXED "actif"
+>
+<!ELEMENT prenom (#PCDATA)>
+
+<!-- DTD EXERCICE 6 : Ressources -->
+<!ELEMENT ressource (titre, contenu?)>
+<!ATTLIST ressource 
+  type (video|pdf|quiz) #REQUIRED
+>
+<!ELEMENT contenu (#PCDATA)>
+
+<!--
+  
+<!ELEMENT video (titre, contenu)>
+<!ELEMENT pdf (titre, contenu)>
+<!ELEMENT quiz (titre)>
+
+<!ELEMENT ressource (video | pdf | quiz)>
+
+<!ELEMENT titre (#PCDATA)>
+<!ELEMENT contenu (#PCDATA)>
+
+-->
+
+
+ 

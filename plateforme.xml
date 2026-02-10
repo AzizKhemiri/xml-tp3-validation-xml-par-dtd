@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE plateforme SYSTEM "file:///Users/macbook/Desktop/Box%20Cours%20ISITCOM/1DNI%2025-26/XML/TP/TP3/plateforme.dtd">
+
+<plateforme>
+    <!-- entity de exercice 5-->
+    <info>
+        <nom>&nomDePlateforme;</nom>
+        <adresse>&adresseDeSite;</adresse>
+    </info>
+    <!-- -->
+    <enseignant id="ENS1">
+        <nom>Mr Fakher</nom>
+        <email>fakher@isitcom.tn</email>
+    </enseignant>
+
+    <cours id="c1" niveau="debutant" enseignant_ref="ENS1">
+        <titre>XML</titre>
+        <description>tech xml</description>
+        <etudiant matricule="ETD1" statut="actif">
+            <nom>Khemiri</nom>
+            <prenom>Aziz</prenom>
+        </etudiant>
+        <etudiant matricule="ETD2" statut="actif">
+            <nom>Aziz</nom>
+            <prenom>Khemiri</prenom>
+        </etudiant>
+
+        <!-- Exercice 6 : Ressources -->
+        <ressource type="video">
+            <titre>Introduction à XML</titre>
+            <contenu>https://www.example.com/video1</contenu>
+        </ressource>
+
+        <ressource type="pdf">
+            <titre>Guide XML PDF</titre>
+            <contenu>guide_xml.pdf</contenu>
+        </ressource>
+
+        <ressource type="quiz">
+            <titre>Quiz XML</titre>
+        </ressource>
+
+
+        <!-- -->
+    </cours>
+
+    <cours id="c2" niveau="intermediaire" enseignant_ref="ENS1">
+        <titre>Java</titre>
+        <description>tech java</description>
+        <etudiant matricule="ETD3" statut="actif">
+            <nom>Khemiri</nom>
+            <prenom>Aziz</prenom>
+        </etudiant>
+        <etudiant matricule="ETD4" statut="actif">
+            <nom>Aziz</nom>
+            <prenom>Khemiri</prenom>
+        </etudiant>
+    </cours>
+
+    <cours id="c3" niveau="avance" enseignant_ref="ENS1">
+        <titre>devops</titre>
+        <description>tech devops</description>
+        <etudiant matricule="ETD5" statut="actif">
+            <nom>Khemiri</nom>
+            <prenom>Aziz</prenom>
+        </etudiant>
+        <etudiant matricule="ETD6" statut="actif">
+            <nom>Aziz</nom>
+            <prenom>Khemiri</prenom>
+        </etudiant>
+    </cours>
+
+</plateforme>
